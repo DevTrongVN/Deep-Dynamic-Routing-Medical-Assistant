@@ -1,0 +1,11 @@
+﻿backend/env/
+backend/environment/
+backend/__pycache__/
+*.pyc
+*.pyo
+backend/models_weights/*.h5
+backend/models_weights/*.pth
+frontend/node_modules/
+npm-debug.log
+.DS_Store
+Thumbs.db
